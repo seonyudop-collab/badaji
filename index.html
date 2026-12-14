@@ -24,6 +24,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="박지 TOP100">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="app.css">
 <style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0}</style>
 </head>
 <body>
@@ -1379,6 +1381,7 @@ new MutationObserver(drawGeo).observe(document.documentElement,{attributes:true,
 </script>
 
 <script type="module" src="firebase-backend.js"></script>
+<script src="app.js"></script>
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </body>
 </html>
